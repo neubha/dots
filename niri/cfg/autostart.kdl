@@ -1,0 +1,7 @@
+// ────────────── Startup Applications ──────────────
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Miscellaneous#spawn-sh-at-startup
+
+    spawn-at-startup "noctalia"
+    // swaybg -i ~/Wallpaper/Wall.jpg >/dev/null 2>&1 &
+    spawn-at-startup "sh" "-c" "cliphist wipe"
+    spawn-at-startup "wl-paste" "--watch" "cliphist" "store"

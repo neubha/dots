@@ -1,0 +1,21 @@
+
+#!/usr/bin/env bash
+
+choice=$(printf "Lock\nLogout\nReboot\nShutdown" | fuzzel --dmenu --lines=4 --width=15 --prompt="Power: ")
+
+case "$choice" in
+    Lock)
+        hyprlock
+        ;;
+
+    Logout)
+        niri msg action quit
+        ;;
+    Reboot)
+        systemctl reboot
+        ;;
+    Shutdown)
+        systemctl poweroff
+        ;;
+esac
+```
