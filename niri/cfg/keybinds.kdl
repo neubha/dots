@@ -12,9 +12,9 @@ binds {
     Mod+Return                          hotkey-overlay-title="Open Terminal: Alacritty" { spawn "alacritty"; }
     Mod+Shift+Return                    hotkey-overlay-title="Open Browser: Zen Browser" { spawn "zen-browser"; }
     // Mod+Space                           { spawn-sh "pkill fuzzel || fuzzel "; }
-    Mod+ESCAPE                         { spawn-sh "/home/neubha/.config/fuzzel/powermenu"; }
+    Mod+ESCAPE                          { spawn-sh "/home/neubha/.config/fuzzel/powermenu"; }
     Mod+V                               { spawn-sh "cliphist list | cut -f2- | fuzzel --dmenu | cliphist decode | wl-copy"; }
-    Mod+Tab                               repeat=false { toggle-overview; }
+    Mod+Tab                             repeat=false { toggle-overview; }
 
     // --- Noctalia ---
     Mod+Ctrl+Shift+Space                hotkey-overlay-title="Open Wallpaper Selector: noctalia wallpaper toggle" { spawn-sh "noctalia msg panel-toggle wallpaper"; }

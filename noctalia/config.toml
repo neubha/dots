@@ -1,0 +1,102 @@
+[bar]
+order = [ "TheBadBar" ]
+
+    [bar.TheBadBar]
+    background_opacity = 0.59999998658895493
+    end = [ "network", "bluetooth", "volume", "brightness", "battery" ]
+    reserve_space = false
+    smart_auto_hide = true
+    start = [ "workspaces" ]
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-0000000000000002" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 1589.5
+    cy = 991.5
+    output = "eDP-2"
+    placement_height = 1067.0
+    placement_width = 1707.0
+    rotation = 0.0
+    type = "clock"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000002]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 151.5
+    cy = 987.5
+    output = "eDP-2"
+    placement_height = 1067.0
+    placement_width = 1707.0
+    rotation = 0.0
+    type = "audio_visualizer"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+        bands = 32
+        show_when_idle = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-2" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 854.0
+    cy = 885.0
+    output = "eDP-2"
+    placement_height = 1067.0
+    placement_width = 1707.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[shell]
+font_family = "MesloLGL Nerd Font Mono"
+screen_time_enabled = true
+
+[theme]
+builtin = "Ayu"
+community_palette = "Catppuccin Mocha Blue"
+mode = "dark"
+pure_black_dark = true
+source = "wallpaper"
+wallpaper_scheme = "m3-monochrome"
+
+[wallpaper.default]
+path = "/home/neubha/Pictures/Wallpaper/wallhaven-6lpdjl_3840x2160.png"
+
+[wallpaper.last]
+path = "/home/neubha/Pictures/Wallpaper/wallhaven-6lpdjl_3840x2160.png"
+
+[wallpaper.monitors.eDP-2]
+path = "/home/neubha/Pictures/Wallpaper/wallhaven-6lpdjl_3840x2160.png"

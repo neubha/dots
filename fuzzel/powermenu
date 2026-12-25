@@ -9,7 +9,7 @@ case "$choice" in
         ;;
 
     Logout)
-        niri msg action quit
+        niri msg action quit --skip-confirmation
         ;;
     Reboot)
         systemctl reboot
@@ -18,4 +18,3 @@ case "$choice" in
         systemctl poweroff
         ;;
 esac
-```
